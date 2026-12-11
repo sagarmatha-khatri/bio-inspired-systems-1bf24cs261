@@ -1,0 +1,7 @@
+1	Genetic Algorithm	J. H. Holland, Genetic Algorithms and the Optimal Allocation of Trials (1973)	doi.org/10.1137/0202009
+2	Particle Swarm Optimization	Kennedy and Eberhart, Particle Swarm Optimization (1995)	doi.org/10.1109/ICNN.1995.488968
+3	Ant Colony Optimization	Dorigo et al., Ant System: Optimization by a Colony of Cooperating Agents (1996)	doi.org/10.1109/3477.484436
+4	Cuckoo Search	Yang and Deb, Cuckoo Search via Lévy Flights (2009)	arxiv.org/abs/1003.1594
+5	Grey Wolf Optimizer	Mirjalili et al., Grey Wolf Optimizer (2014)	doi.org/10.1016/j.advengsoft.2013.12.007
+6	Parallel Cellular Algorithm	A Continuous-State Cellular Automata Algorithm for Global Optimization (2021)	arxiv.org/abs/2103.02076
+7	Gene Expression Algorithm	C. Ferreira, Gene Expression Programming: A New Adaptive Algorithm for Solving Problems (2001)	arxiv.org/abs/cs/0102027
